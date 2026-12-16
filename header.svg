@@ -4,11 +4,11 @@
     .mono {
       font-family: ui-monospace, "SF Mono", "Cascadia Code", "JetBrains Mono", Menlo, Consolas, "Liberation Mono", monospace;
     }
-    .eyebrow  { font-size: 15px; fill: #939FBD; }
-    .display  { font-size: 42px; font-weight: 600; fill: #F3F7FF; }
-    .site     { font-size: 13px; fill: #939FBD; }
-    .bar      { fill: #FE002A; }
-    .cursor   { fill: #FE002A; }
+    .eyebrow  { font-size: 15px; fill: #A7A4A3; }
+    .display  { font-size: 42px; font-weight: 600; fill: #F7F4F4; }
+    .site     { font-size: 13px; fill: #A7A4A3; }
+    .bar      { fill: #FA1E14; }
+    .cursor   { fill: #FA1E14; }
 
     /* Defaults below are the FINAL state, so the banner still reads
        correctly if animations are unsupported or reduced. */
@@ -74,7 +74,7 @@
   </style>
 
   <!-- Card -->
-  <rect x="0.5" y="0.5" width="839" height="249" rx="12" fill="#0A0F1C" stroke="#313C5A"/>
+  <rect x="0.5" y="0.5" width="839" height="249" rx="12" fill="#100C0C" stroke="#383434"/>
 
   <!-- Eyebrow -->
   <text class="mono eyebrow" x="48" y="66" textLength="351" lengthAdjust="spacingAndGlyphs">// CUZETH · software engineer &amp; builder</text>
